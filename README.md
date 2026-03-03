@@ -61,6 +61,10 @@ AI: OpenAI API • Prompt Engineering
 
 ### Where to Find Me
 
+Contact: +91-8871164494
+
+Email: sisodiya.pawan85@gmail.com
+
 LinkedIn: https://www.linkedin.com/in/pawan-sisodiya
 
 Medium: https://medium.com/@sisodiya.pawan85
