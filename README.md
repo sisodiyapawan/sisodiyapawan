@@ -6,6 +6,8 @@ Proven track record of leading 15+ engineers, driving backend architecture decis
 
 I specialize in backend system design, performance optimization, cloud infrastructure, and AI-powered integrations.
 
+Contributed to full-stack development using HTML, CSS, and jQuery for multiple web applications.
+
 ### Strengths
 
 - Node.js, Express.js, PHP
