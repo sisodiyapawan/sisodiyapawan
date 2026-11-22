@@ -14,15 +14,13 @@ Contributed to full-stack development using HTML, CSS, and jQuery for multiple w
 
 - Responsive frontend using React.js
 
-- Microservices architecture & scalable API design
+- Monolithic architecture & scalable API design
 
-- MySQL (10M+ records), MongoDB, Redis optimization
+- MySQL (10M+ records), MongoDB, Redis
 
 - Authentication, Authorization, RBAC, Rate Limiting
 
 - CI/CD automation (GitHub Actions, Azure DevOps)
-
-- AWS infrastructure (EC2, IAM, Security Groups)
 
 - OpenAI API integration & Prompt Engineering
 
@@ -58,9 +56,13 @@ Databases: MySQL • MongoDB • PostgreSQL • Redis
 
 Cloud & DevOps: AWS • Docker • GitHub Actions • Azure DevOps
 
-Architecture: Microservices • REST APIs • Secure API Design
+Architecture: Monolithic • REST APIs • Secure API Design
 
-AI: OpenAI API • Prompt Engineering
+AI: OpenAI API • Prompt Engineering • Symantic Search  • RAG
+
+
+Familiar with and easyly can work on:
+Docker | RabbitMQ | Microservices | Event-Driven Architecture | Messaging-Based Integration
 
 
 ### Where to Find Me
