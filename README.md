@@ -12,6 +12,8 @@ Contributed to full-stack development using HTML, CSS, and jQuery for multiple w
 
 - Node.js, Express.js, PHP
 
+- Responsive frontend using React.js
+
 - Microservices architecture & scalable API design
 
 - MySQL (10M+ records), MongoDB, Redis optimization
@@ -50,7 +52,7 @@ Contributed to full-stack development using HTML, CSS, and jQuery for multiple w
 
 Backend: Node.js • Express • PHP
 
-Frontend: HTML • CSS • jQuery
+Frontend: React.js • HTML • CSS • jQuery
 
 Databases: MySQL • MongoDB • PostgreSQL • Redis
 
